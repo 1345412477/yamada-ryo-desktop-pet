@@ -1,6 +1,0 @@
-Traceback (most recent call last):
-  File "desktop_pet.py", line 2641, in animate
-    r = random.randint(1, total)
-  File "random.py", line 340, in randint
-  File "random.py", line 316, in randrange
-TypeError: 'float' object cannot be interpreted as an integer
