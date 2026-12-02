@@ -1,0 +1,27 @@
+{
+ "wall": {
+  "file": "wall.jpg",
+  "w": 640,
+  "h": 480
+ },
+ "rain": {
+  "file": "rain.jpg",
+  "w": 640,
+  "h": 480
+ },
+ "night": {
+  "file": "night.jpg",
+  "w": 640,
+  "h": 480
+ },
+ "bass": {
+  "file": "bass.jpg",
+  "w": 640,
+  "h": 480
+ },
+ "toast": {
+  "file": "toast.jpg",
+  "w": 1000,
+  "h": 286
+ }
+}

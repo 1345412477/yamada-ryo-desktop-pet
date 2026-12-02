@@ -1,0 +1,23 @@
+# 构建产物
+build/
+build_dbg/
+build_share/
+dist/
+dist_dbg/
+dist_dir/
+dist_share/
+分享版/
+# 打包压缩包
+*.zip
+*.exe
+*.7z
+# 预览与截图
+previews/
+tools/shots/
+# Python
+__pycache__/
+*.pyc
+# 编辑器
+.workbuddy/
+.idea/
+.vscode/
